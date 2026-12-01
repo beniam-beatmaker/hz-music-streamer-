@@ -567,6 +567,7 @@
     // ========== GLOBAL TRACK DATABASE - AVAILABLE IMMEDIATELY ==========
     // This MUST be defined BEFORE any functions that use it
     window.trackData = {
+      'Never Chase Luh': { url: 'https://storage.googleapis.com/hertz-music-folder/Stop%20Chasin%20Luh.mp3', title: 'Never Chase Luh', artist: 'Beniam Tedla' },
       'Watch': { url: 'https://storage.googleapis.com/hertz-music-folder/watch.mp3', title: 'Watch', artist: 'Slattz' },
       'Berg': { url: 'https://storage.googleapis.com/hertz-music-folder/berg.mp3', title: 'Berg', artist: 'B-Mecha' },
       'Something Else': { url: 'https://storage.googleapis.com/hertz-music-folder/Something%20Else.wav', title: 'Something Else', artist: 'B Tilla' },
@@ -1814,7 +1815,7 @@ last i checked this is best, specially since it could be real safe`;
 
     // Comprehensive track list for random autoplay - includes ALL tracks from the app
     window.allAvailableTracks = [
-      { id: 'Something Else', url: 'https://storage.googleapis.com/hertz-music-folder/Something%20Else.wav', title: 'Something Else', artist: 'B Tilla' },
+      { id: 'Never Chase Luh', url: 'https://storage.googleapis.com/hertz-music-folder/Stop%20Chasin%20Luh.mp3', title: 'Never Chase Luh', artist: 'Beniam Tedla' },   
       { id: 'Love You Too', url: 'https://storage.googleapis.com/hertz-music-folder/Teddy%20Tedla.wav', title: 'Love You Too', artist: 'Desiree' },
       { id: 'Honey Be Mine', url: 'https://storage.googleapis.com/hertz-music-folder/Honey%20Be%20Mine.mp3', title: 'Honey Be Mine', artist: 'B-Tilla' },
       { id: 'Love You Deeep!!!', url: 'https://storage.googleapis.com/hertz-music-folder/Love%20Youuu%20Deep.mp3', title: 'Love You Deeep!!!', artist: 'B-Tilla' },
@@ -9494,6 +9495,15 @@ last i checked this is best, specially since it could be real safe`;
                   <div class="recent-track-info">
                     <div class="recent-track-name">Ride all Night</div>
                     <div class="recent-track-artist">Beniam TedlAI</div>
+                  </div>
+                <div class="recent-track-time">Just now</div>
+                  <div class="recent-track-actions"><button class="track-like-btn" onclick="toggleLike(this, event)">♡</button><button class="track-menu-btn" onclick="showTrackMenu(event)">⋯</button></div>
+                </div>
+                <div class="recent-track-item" onclick="playNewTrack('Stop Chasin Luh', 'https://storage.googleapis.com/hertz-music-folder/Stop%20Chasin%20Luh.mp3', 'Stop Chasin Luh', 'Beniam TedlA');" style="cursor: pointer; background: rgba(255,215,0,0.05); border-left: 3px solid gold;">
+                  <div class="recent-track-artwork"><img loading="lazy" src="https://api.iconify.design/mdi/weather-night.svg?color=%23ffd700" alt="Stop Chasin Luh cover" style="width:40px;height:40px;border-radius:4px;object-fit:cover;"></div>
+                  <div class="recent-track-info">
+                    <div class="recent-track-name">Stop Chasin Luh</div>
+                    <div class="recent-track-artist">Beniam TedlA</div>
                   </div>
                  
                   <div class="recent-track-time">Just now</div>
